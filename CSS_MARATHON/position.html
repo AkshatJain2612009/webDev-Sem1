@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.relative {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  border: 3px solid green;
+  border-radius: 10px;
+} 
+
+div.absolute {
+  position: absolute;
+  /* top: 95px; */
+  bottom: 0px;
+  /* right: 150px; */
+  left: 0px;
+  width: 200px;
+  height: 100px;
+  border: 3px solid red;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<div class="relative" style="text-align: right;">DIV 1
+  <div class="absolute">DIV 2</div>
+</div>
+
+</body>
+</html>
