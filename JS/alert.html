@@ -6,7 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    <button id="myButton" onclick="alert('Hello, JavaScript!');">ALERT CLICK</button>
-    <button id="myButton2" onclick="console.log('Hello, JavaScript!');">CONSOLE LOG CLICK</button>
+    <p id="demo">This is a demonstration of JavaScript.</p>
+    <button id="myButton" onclick="alert('<h1>Hello, JavaScript!</h1>');">ALERT CLICK</button>
+    <button id="myButton2" onclick="console.log('<h1>Hello, JavaScript!</h1>');">CONSOLE LOG CLICK</button>
+    <script>
+        document.write('<h1>Akshat Jain</h1>');
+        document.getElementById('demo').innerHTML = '<h1>Modified by JavaScript</h1>';
+    </script>
 </body>
 </html>
